@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avtosh: Baku Drift</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/baku-drift/icon.png">
+<style>
+  body { font: 17px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: #e8eaf0; background: #11131b; margin: 0; text-align: center; }
+  main { max-width: 480px; margin: 0 auto; padding: 32px 20px 48px; }
+  img.icon { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 24px; margin: 14px 0 6px; }
+  .code { display: inline-block; margin: 14px 0 6px; padding: 12px 22px; border-radius: 14px; background: #241a0c; border: 2px solid #f5a524;
+          color: #ffd256; font-size: 30px; font-weight: 800; letter-spacing: .5px; user-select: all; }
+  button.copy { background: none; border: 0; color: #9aa3b5; text-decoration: underline; font-size: 15px; cursor: pointer; }
+  a.store { display: block; margin: 12px auto 0; max-width: 320px; padding: 14px; border-radius: 14px; background: #f5a524; color: #1a1206;
+            font-weight: 800; text-decoration: none; }
+  a.alt { background: #262b3a; color: #e8eaf0; }
+  p.small { color: #9aa3b5; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="/baku-drift/icon.png" alt="">
+  <h1 id="t">Avtosh: Baku Drift</h1>
+  <p id="s">Dostun səni Avtosh-a dəvət edir!</p>
+  <div class="code" id="code">-</div><br>
+  <button class="copy" id="copy">Kopyala</button>
+  <p class="small" id="how">Oyunu yüklə, ilk açılışda “Səni kim dəvət edib?” sualına bu adı yaz. Oyun artıq qurulubsa, bu linkə yenidən toxun.</p>
+  <a class="store" id="ios" href="https://apps.apple.com/app/id6831514439">App Store</a>
+  <a class="store alt" id="android" href="https://play.google.com/store/apps/details?id=com.bahruzshabili.bakudrift">Google Play</a>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), name = (q.get("ref") || "").trim();
+  if (!/^[\p{L}\p{N}_.\-]{3,16}$/u.test(name)) name = "";
+  var T = {
+    az: ["Dostun səni Avtosh-a dəvət edir!", "Kopyala", "Kopyalandı", "Oyunu yüklə, ilk açılışda “Səni kim dəvət edib?” sualına bu adı yaz. Oyun artıq qurulubsa, bu linkə yenidən toxun."],
+    en: ["Your friend invites you to Avtosh!", "Copy", "Copied", "Install the game and type this name at the first start (“Who invited you?”). Already installed? Tap the link again."],
+    ru: ["Друг приглашает тебя в Avtosh!", "Копировать", "Скопировано", "Установи игру и при первом запуске впиши это имя («Кто тебя пригласил?»). Игра уже стоит? Нажми на ссылку ещё раз."],
+    tr: ["Arkadaşın seni Avtosh'a davet ediyor!", "Kopyala", "Kopyalandı", "Oyunu yükle, ilk açılışta “Seni kim davet etti?” sorusuna bu adı yaz. Oyun zaten yüklüyse linke tekrar dokun."]
+  };
+  var lang = (navigator.language || "az").slice(0, 2), t = T[lang] || T.az;
+  document.documentElement.lang = T[lang] ? lang : "az";
+  document.getElementById("s").textContent = t[0];
+  document.getElementById("copy").textContent = t[1];
+  document.getElementById("how").textContent = t[3];
+  document.getElementById("code").textContent = name || "-";
+  if (!name) { document.getElementById("code").style.display = "none"; document.getElementById("copy").style.display = "none"; }
+  document.getElementById("copy").onclick = function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(name).then(function () { document.getElementById("copy").textContent = t[2]; });
+  };
+  var a = document.getElementById("android");
+  if (name) a.href += "&referrer=" + encodeURIComponent("ref=" + name);
+  var ua = navigator.userAgent;
+  if (/android/i.test(ua)) { document.getElementById("ios").style.display = "none"; a.classList.remove("alt"); if (name) location.replace(a.href); }
+  else if (/iphone|ipad|ipod|macintosh/i.test(ua)) a.style.display = "none";
+})();
+</script>
+</body>
+</html>
