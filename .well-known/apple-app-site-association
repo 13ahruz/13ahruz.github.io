@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H6F75RDPQ9.com.bahruzshabili.bakudrift"],
+        "components": [
+          { "/": "/r/*", "comment": "Avtosh friend invite: /r/?ref=<name>" }
+        ]
+      }
+    ]
+  }
+}
