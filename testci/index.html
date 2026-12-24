@@ -4,8 +4,11 @@ a.b{display:inline-block;background:#0b6b4f;color:#fff;padding:.8rem 1.4rem;bord
 h1{line-height:1.15}a{color:#0b6b4f}@media(prefers-color-scheme:dark){body{background:#101613;color:#e4ebe6}a{color:#6fd3ae}}</style>
 <title>Testçi</title><h1>Testçi</h1><p>Google Play testləri üçün qrup tətbiqi: öz tətbiqini əlavə et, başqalarınınkını sına.</p>
 <p id="get">Yükləmək üçün qrupda paylaşılan tam linki aç.</p>
-<ol><li>Faylı yüklə və aç. Telefon soruşsa, brauzerə quraşdırma icazəsi ver.</li><li>Qeydiyyatdan keç. Qrup kodu hazır yazılıb.</li>
-<li>Tətbiqin göstərdiyi “İstifadə məlumatı” icazəsini aç ki, oynama vaxtın sayılsın.</li></ol><p><a href="privacy.html">Məxfilik</a></p><script>
+<p>Android 8 və yuxarı. Versiya 1.4.</p><ol><li>Linki Chrome-da aç, faylı yüklə və aç. Telefon soruşsa, brauzerə quraşdırma icazəsi ver.</li>
+<li>Köhnə Testçi varsa və üstünə qurulmursa, onu sil və yenidən qur. Hesabın itmir, eyni istifadəçi adı ilə gir.</li>
+<li>Qeydiyyatdan keç. Qrup kodu hazır yazılıb. Play Store-dakı Gmail-ini yaz və “Qrupa qoşul” addımını tamamla.</li>
+<li>Tətbiqin göstərdiyi “İstifadə məlumatı” icazəsini aç ki, oynama vaxtın sayılsın.</li></ol>
+<p><b>İcazə açılmırsa və ya boz görünürsə:</b> telefonun Ayarlar → Tətbiqlər → Testçi səhifəsini aç, yuxarıdakı ⋮ işarəsinə bas, “Məhdudlaşdırılmış ayarlara icazə ver” (Allow restricted settings) seç, sonra icazəni yenidən yandır.</p><p><a href="privacy.html">Məxfilik</a></p><script>
 // The group code is after "#", so it never reaches GitHub.
 var k = location.hash.slice(1);
 if (/^[0-9a-zA-Z]{4,40}$/.test(k)) document.getElementById("get").innerHTML = '<a class="b" href="https://testci.sancaq.az/apk/' + k + '/Testci.apk">Android üçün yüklə</a>';
