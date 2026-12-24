@@ -3,6 +3,10 @@
 a.b{display:inline-block;background:#0b6b4f;color:#fff;padding:.8rem 1.4rem;border-radius:.7rem;text-decoration:none;font-weight:600}
 h1{line-height:1.15}a{color:#0b6b4f}@media(prefers-color-scheme:dark){body{background:#101613;color:#e4ebe6}a{color:#6fd3ae}}</style>
 <title>Testçi</title><h1>Testçi</h1><p>Google Play testləri üçün qrup tətbiqi: öz tətbiqini əlavə et, başqalarınınkını sına.</p>
-<p><a class="b" href="Testci.apk">Android üçün yüklə</a></p>
-<ol><li>Faylı yüklə və aç. Telefon soruşsa, brauzerə quraşdırma icazəsi ver.</li><li>Qrup kodu ilə qeydiyyatdan keç.</li>
-<li>Tətbiqin göstərdiyi “İstifadə məlumatı” icazəsini aç ki, oynama vaxtın sayılsın.</li></ol><p><a href="privacy.html">Məxfilik</a></p></html>
+<p id="get">Yükləmək üçün qrupda paylaşılan tam linki aç.</p>
+<ol><li>Faylı yüklə və aç. Telefon soruşsa, brauzerə quraşdırma icazəsi ver.</li><li>Qeydiyyatdan keç. Qrup kodu hazır yazılıb.</li>
+<li>Tətbiqin göstərdiyi “İstifadə məlumatı” icazəsini aç ki, oynama vaxtın sayılsın.</li></ol><p><a href="privacy.html">Məxfilik</a></p><script>
+// The group code is after "#", so it never reaches GitHub.
+var k = location.hash.slice(1);
+if (/^[0-9a-zA-Z]{4,40}$/.test(k)) document.getElementById("get").innerHTML = '<a class="b" href="https://testci.sancaq.az/apk/' + k + '/Testci.apk">Android üçün yüklə</a>';
+</script></html>
