@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qala — Support</title>
+<style>body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e9e6df;background:#14171b;margin:0}main{max-width:720px;margin:0 auto;padding:28px 20px 64px}h1{font-size:28px;line-height:1.25;margin:22px 0 4px}h2{font-size:19px;margin:28px 0 4px;color:#ffb27a}p{margin:8px 0}.muted{color:#a3a8ad}a{color:#ff9a4d}img{width:88px;border-radius:20px;display:block}nav{display:flex;flex-wrap:wrap;gap:8px}nav a{padding:8px 14px;border:1px solid #3a4047;border-radius:8px;text-decoration:none;color:#e9e6df}nav a.on{background:#ff7b1f;border-color:#ff7b1f;color:#14171b}section{display:none}section.on{display:block}</style>
+<noscript><style>section{display:block}</style></noscript>
+</head>
+<body>
+<main>
+<nav><a href="#az" data-l="az">Azərbaycanca</a><a href="#en" data-l="en">English</a><a href="#ru" data-l="ru">Русский</a><a href="#tr" data-l="tr">Türkçe</a></nav>
+<img src="icon.png" alt="Qala" style="margin-top:22px">
+<section id="az">
+<h1>Qala</h1>
+<p class="muted">Botlara qarşı, internetsiz oynanan birinci şəxs atışma oyunu.</p>
+<h2>Əlaqə</h2>
+<p>Xəta tapmısınız və ya təklifiniz var? Telefonunuzun modelini yazıb məktub göndərin: <a href="mailto:bahruzshabili@gmail.com">bahruzshabili@gmail.com</a></p>
+<h2>Necə oynamalı?</h2>
+<p>Sol barmaqla hərəkət edin, sağ barmaqla ətrafa baxın. Atəş düyməsi ekranın hər iki tərəfindədir.</p>
+<h2>Düymələrin yerini dəyişmək olar?</h2>
+<p>Bəli. Ayarlar → Düymələr bölməsində hər düymənin yerini, ölçüsünü və görünməsini dəyişə bilərsiniz.</p>
+<h2>Oyun ləng işləyir</h2>
+<p>Ayarlar → Görüntü bölməsində qrafikanı «Aşağı» seçin.</p>
+<p style="margin-top:28px"><a href="privacy.html#az">Məxfilik siyasəti</a></p>
+</section>
+<section id="en">
+<h1>Qala</h1>
+<p class="muted">An offline first-person shooter against bots.</p>
+<h2>Contact</h2>
+<p>Found a problem or have an idea? Write to us and tell us your phone model: <a href="mailto:bahruzshabili@gmail.com">bahruzshabili@gmail.com</a></p>
+<h2>How do I play?</h2>
+<p>Move with your left thumb and look around with your right. There is a fire button on both sides of the screen.</p>
+<h2>Can I move the buttons?</h2>
+<p>Yes. In Settings → Buttons you can change the place, size and visibility of every button.</p>
+<h2>The game runs slowly</h2>
+<p>In Settings → Picture, set Graphics to Low.</p>
+<p style="margin-top:28px"><a href="privacy.html#en">Privacy policy</a></p>
+</section>
+<section id="ru">
+<h1>Qala</h1>
+<p class="muted">Шутер от первого лица против ботов, без интернета.</p>
+<h2>Контакты</h2>
+<p>Нашли ошибку или есть идея? Напишите нам и укажите модель телефона: <a href="mailto:bahruzshabili@gmail.com">bahruzshabili@gmail.com</a></p>
+<h2>Как играть?</h2>
+<p>Двигайтесь левым большим пальцем, осматривайтесь правым. Кнопки огня есть с обеих сторон экрана.</p>
+<h2>Можно ли передвинуть кнопки?</h2>
+<p>Да. В разделе «Настройки → Кнопки» можно изменить место, размер и видимость каждой кнопки.</p>
+<h2>Игра работает медленно</h2>
+<p>В разделе «Настройки → Графика» выберите низкое качество.</p>
+<p style="margin-top:28px"><a href="privacy.html#ru">Политика конфиденциальности</a></p>
+</section>
+<section id="tr">
+<h1>Qala</h1>
+<p class="muted">Botlara karşı, internetsiz oynanan birinci şahıs nişancı oyunu.</p>
+<h2>İletişim</h2>
+<p>Bir hata mı buldunuz, öneriniz mi var? Telefon modelinizi belirterek bize yazın: <a href="mailto:bahruzshabili@gmail.com">bahruzshabili@gmail.com</a></p>
+<h2>Nasıl oynanır?</h2>
+<p>Sol baş parmağınızla hareket edin, sağ baş parmağınızla etrafa bakın. Ekranın iki yanında da ateş tuşu vardır.</p>
+<h2>Tuşların yerini değiştirebilir miyim?</h2>
+<p>Evet. Ayarlar → Tuşlar bölümünde her tuşun yerini, boyutunu ve görünürlüğünü değiştirebilirsiniz.</p>
+<h2>Oyun yavaş çalışıyor</h2>
+<p>Ayarlar → Görüntü bölümünde grafiği Düşük yapın.</p>
+<p style="margin-top:28px"><a href="privacy.html#tr">Gizlilik politikası</a></p>
+</section>
+
+</main>
+<script>function show(){var l=(location.hash||'').slice(1);if(!document.getElementById(l)){l=(navigator.language||'az').slice(0,2);if(!document.getElementById(l))l='en'}document.querySelectorAll('section,nav a').forEach(function(e){e.classList.toggle('on',e.id===l||e.getAttribute('data-l')===l)});document.documentElement.lang=l}addEventListener('hashchange',show);show()</script>
+</body>
+</html>
